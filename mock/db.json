@@ -1,0 +1,44 @@
+{
+  "turfs": [
+    {
+      "id": 1,
+      "name": "PlayZone Turf",
+      "location": "Thrissur",
+      "price": 500,
+      "image": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=400&h=300&fit=crop",
+      "description": "Outdoor turf with lights",
+      "slots": [
+        { "id": "s1", "time": "6:00 PM - 7:00 PM", "available": true },
+        { "id": "s2", "time": "7:00 PM - 8:00 PM", "available": false },
+        { "id": "s3", "time": "8:00 PM - 9:00 PM", "available": true }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "GreenField Arena",
+      "location": "Kochi",
+      "price": 650,
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=400&h=300&fit=crop",
+      "description": "Indoor arena with AC",
+      "slots": [
+        { "id": "s4", "time": "6:00 PM - 7:00 PM", "available": true },
+        { "id": "s5", "time": "7:00 PM - 8:00 PM", "available": true },
+        { "id": "s6", "time": "8:00 PM - 9:00 PM", "available": false }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "SportZone Complex",
+      "location": "Calicut",
+      "price": 400,
+      "image": "https://images.unsplash.com/photo-1459865264687-595d652de67e?w=400&h=300&fit=crop",
+      "description": "Budget-friendly outdoor turf",
+      "slots": [
+        { "id": "s7", "time": "6:00 PM - 7:00 PM", "available": true },
+        { "id": "s8", "time": "7:00 PM - 8:00 PM", "available": true },
+        { "id": "s9", "time": "8:00 PM - 9:00 PM", "available": true }
+      ]
+    }
+  ],
+  "bookings": []
+}
